@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Westwood Walk · UCLA 校园探索</title>
+<title>ucla_campus · UCLA 校园探索</title>
 <meta name="description" content="在浏览器里漫游 UCLA：骑车、航拍、收集校园纪念章，挑战五球投篮。非官方单人体验，无需注册。">
 <meta name="theme-color" content="#10253d">
-<meta property="og:title" content="Westwood Walk · UCLA 校园探索">
+<meta property="og:title" content="ucla_campus · UCLA 校园探索">
 <meta property="og:description" content="来 UCLA 散个步，找齐五枚纪念章，拍一张蓝金明信片。">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://jackson2004a.github.io/uclaverse/">
+<meta property="og:url" content="https://jackson2004a.github.io/ucla_campus/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%2310253d' rx='14' width='64' height='64'/%3E%3Cpath d='M9 15L22 49L32 26L42 49L55 15' fill='none' stroke='%23ffda76' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#98caea;color:white;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none}
@@ -117,7 +117,7 @@ input[type=search]{font:inherit;outline:none;width:100%;border:1px solid #c8d3d8
 <div id="opening" style="position:fixed;inset:0;z-index:4;display:grid;place-items:center;background:#152b42;color:#fff5d6;letter-spacing:3px;font-size:15px">正在载入校园实景贴图…</div>
 <canvas id="view" aria-label="校园 3D 视图" tabindex="0"></canvas><div class="veil"></div>
 <div id="hud">
-<header><div class="name"><b>UCLA &nbsp; / &nbsp; WESTWOOD WALK</b><h1 id="location">Royce Hall</h1>
+<header><div class="name"><b>ucla_campus</b><h1 id="location">Royce Hall</h1>
 <button id="passport" class="tiny glass"><i data-i="stamp"></i><span id="progress">校园护照</span><em></em><i data-i="coin"></i><span id="balance"></span></button></div>
 <div class="actions glass">
 <button id="atlas" title="校园地图 M"><i data-i="map"></i>地图</button>
@@ -147,7 +147,7 @@ input[type=search]{font:inherit;outline:none;width:100%;border:1px solid #c8d3d8
 <footer><span>非官方 · 校园漫游</span><span>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span></footer>
 <dialog id="sheet"><div id="sheetTop"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div><div id="sheetBody"></div></dialog>
 
-<dialog id="info"><h2>Westwood Walk</h2><p>在 UCLA 核心区散步，看看两座地标怎样隔着草坪相望。从广场向西走，就能沿 Janss Steps 下坡。</p><p>WASD 移动，左右方向键转向，拖动环顾，Shift 加速，空格跳跃，1–4 回到经典机位。手机用摇杆移动。<br>M 地图 · G 跟随 · B 骑行 · U 航拍 · P 相机 · E 互动 · J 活动 · Esc 返回。<br>到达地图上的目标可获得印章和金币，飞行不计打卡。进度和个人纪录保存在当前浏览器。</p><p>非官方校园游戏。餐饮、价格、活动和道具均为游戏设定。道路和楼宇轮廓来自公开地图，立面、楼高、地形与植被经过简化或估算。只开放核心区室外，部分小路未绘制。不能用作实地导航。</p>
+<dialog id="info"><h2>ucla_campus</h2><p>在 UCLA 核心区散步，看看两座地标怎样隔着草坪相望。从广场向西走，就能沿 Janss Steps 下坡。</p><p>WASD 移动，左右方向键转向，拖动环顾，Shift 加速，空格跳跃，1–4 回到经典机位。手机用摇杆移动。<br>M 地图 · G 跟随 · B 骑行 · U 航拍 · P 相机 · E 互动 · J 活动 · Esc 返回。<br>到达地图上的目标可获得印章和金币，飞行不计打卡。进度和个人纪录保存在当前浏览器。</p><p>非官方校园游戏。餐饮、价格、活动和道具均为游戏设定。道路和楼宇轮廓来自公开地图，立面、楼高、地形与植被经过简化或估算。只开放核心区室外，部分小路未绘制。不能用作实地导航。</p>
 <small>地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>，<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>。<a id="data" download="UCLA-core-ODbL.json">下载处理后的数据</a>。渲染使用 Three.js（MIT，许可附在文件内）。</small>
 <small>建筑实景贴图 · <a href="https://www.college.ucla.edu/wp-content/uploads/2026/05/2018-04_Royce_PhotoCredit_UCOP-6-scaled.jpg" target="_blank" rel="noopener">Royce Hall，UCOP / UCLA College</a>；<a href="https://assets.alumni.ucla.edu/2026-site/uploads/2026/07/ZHH_5995-HDR.jpg" target="_blank" rel="noopener">Powell Library，Hon Hoang / UCLA Alumni</a>。本站对原图进行了透视校正、裁切、局部修补和调色。照片权利归原权利人所有。</small>
 <small>实拍地表、全景天空与树木素材 · <a href="https://polyhaven.com/license" target="_blank" rel="noopener">Poly Haven，CC0</a>。其中树木为模型渲染切片，非现场照片。</small>
@@ -677,7 +677,7 @@ counter(-193,146.25,false);counter(-118,169.4,true);
  const rim=finish(new T.TorusGeometry(.287,.024,9,42),mat(0xe4552c),x+1.84,y+3.05,z);
  rim.rotation.x=PI/2;
  const net=finish(new T.CylinderGeometry(.281,.161,.47,12,4,true),new T.MeshBasicMaterial({color:0xfff6d9,wireframe:true}),x+1.84,y+2.81,z);
- sign(x+.15,y+1.42,z,.74,.82,'#153355',['WESTWOOD','HOOPS','05'],PI/2);
+ sign(x+.15,y+1.42,z,.74,.82,'#153355',['ucla_campus','HOOPS','05'],PI/2);
 }
 
 
@@ -1012,7 +1012,7 @@ function startBall(){
  q.fillStyle='#20609a';q.strokeStyle='#f8f5dd';q.lineWidth=4;
  q.beginPath();q.moveTo(230,470);q.lineTo(570,470);q.lineTo(700,622);q.lineTo(100,622);q.closePath();q.fill();q.stroke();
  q.beginPath();q.ellipse(400,622,300,71,0,0,PI);q.stroke();
- q.fillStyle='#fff9';q.font='italic bold 30px Georgia';q.textAlign='center';q.fillText('WESTWOOD',400,535);
+ q.fillStyle='#fff9';q.font='italic bold 30px Georgia';q.textAlign='center';q.fillText('ucla_campus',400,535);
  function update(msg='点画面对准篮筐，按住蓄力，进入金区时松手'){
   $('score').textContent='已投 '+count+' / 5　命中 '+made+'　·　'+msg
  }
@@ -1121,7 +1121,7 @@ function snap(){
  const label=$('location').textContent;
  if(paper){
   q.fillStyle='#ffd46c';q.font='italic '+w*.05+'px Georgia';q.fillText(label,b,h+2*b+caption*.57,w*.64);
-  q.textAlign='right';q.font='bold '+w*.022+'px sans-serif';q.fillText('WESTWOOD WALK',w+b,h+2*b+caption*.46);
+  q.textAlign='right';q.font='bold '+w*.022+'px sans-serif';q.fillText('ucla_campus',w+b,h+2*b+caption*.46);
   q.fillStyle='#fffcf8';q.font=w*.018+'px sans-serif';q.fillText('UCLA    /    '+new Date().toLocaleDateString(),w+b,h+2*b+caption*.77)
  }
 
